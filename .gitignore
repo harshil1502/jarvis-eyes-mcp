@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Compiled Swift binary (built locally; user runs `npm run build:swift`)
+swift/ax-tree
+swift/*.swiftmodule
+swift/*.swiftdoc
+swift/*.dSYM/
+
+# Test output
+coverage/
+.nyc_output/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime
+*.pid
+*.seed
+*.pid.lock
+
+# Auto-generated AI tooling artifacts (not part of public source)
+.claude/
+skills-lock.json
+CLAUDE.md

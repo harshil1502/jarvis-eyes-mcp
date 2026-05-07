@@ -1,0 +1,31 @@
+{
+  "name": "jarvis-eyes-mcp",
+  "version": "1.0.0",
+  "description": "Low-latency macOS GUI viewer MCP server — accessibility tree + targeted screenshots + navigation",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "build:swift": "cd swift && swiftc -O ax-tree.swift ax-element.swift -o ax-tree",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "macos",
+    "accessibility",
+    "gui"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.3"
+  }
+}
